@@ -91,8 +91,3 @@ Eğer yarışma yükleme dosya adı farklı ise (ör. `submission1.csv`), dosya 
 ## Üretilebilirlik (Reproducibility)
 
 - `random_state/random_seed=42` kullanılmıştır.
-
-## Lisans
-
-Bu repo yarışma/çalışma amacıyla hazırlanmıştır. (İstenirse lisans eklenebilir.)
-
